@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+data/*.db
+!data/.gitkeep
+.ipynb_checkpoints/
+.pytest_cache/
+venv/
+.venv/
